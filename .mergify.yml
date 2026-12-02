@@ -1,7 +1,7 @@
 queue_rules:
   - name: duplicated default from merge PRs labeled ready-to-merge
     queue_conditions:
-      - status-success=Finish Test
+      - check-success=Finish Test
       - label=ready-to-merge
     merge_conditions:
       # Conditions to get out of the queue (= merged)
